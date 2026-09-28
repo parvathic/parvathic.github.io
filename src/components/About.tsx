@@ -22,7 +22,7 @@ export default function About() {
 
           <div className="font-mono text-sm leading-7 text-muted space-y-4">
             <p>
-              I&apos;m a backend and cloud infrastructure engineer based in
+              I&apos;m a backend software engineer based in
               San Jose, CA, with over six years of experience shipping
               production systems at scale. At Broadcom (formerly VMware), I
               architect enterprise Python backends used by thousands of

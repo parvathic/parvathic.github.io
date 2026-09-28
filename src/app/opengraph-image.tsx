@@ -54,7 +54,7 @@ export default function Image() {
             marginBottom: 40,
           }}
         >
-          Backend & Cloud Infrastructure Engineer_
+          Backend Software Engineer_
         </div>
         <div
           style={{
@@ -63,7 +63,7 @@ export default function Image() {
             color: "#71717a",
           }}
         >
-          6+ years · Broadcom & VMware · AI agents · Cloud at scale
+          6+ years · Broadcom & VMware · Python backends · AI agents
         </div>
       </div>
     ),

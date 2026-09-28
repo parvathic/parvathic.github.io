@@ -20,7 +20,7 @@ const COMMANDS: Record<string, string[]> = {
     "  help        - Show this message",
   ],
   about: [
-    "Backend & Cloud Infrastructure Engineer @ Broadcom",
+    "Backend Software Engineer @ Broadcom",
     "6+ years building enterprise systems at scale.",
     "Previously Cloud SRE @ VMware.",
     "",
@@ -36,9 +36,11 @@ const COMMANDS: Record<string, string[]> = {
     "Data:      RabbitMQ | Jira | StackStorm | BigPanda",
   ],
   projects: [
-    "1. Zero-Touch Network Provisioning - SJSU Graduate Research",
-    "2. Mobile Ad-Hoc Network Simulator - SJSU Graduate Research",
-    "3. OpenSSL VPN Tunnel              - SJSU Graduate Research",
+    "The Time Shelf - Personal Project",
+    "  A 3D bookshelf of my reading life: FastAPI backend,",
+    "  local LLM tagging + embeddings, hybrid search, and",
+    "  a collaborative-filtering recommender.",
+    "  Live: time-shelf.fly.dev",
     "",
     'Type "open projects" to scroll to details.',
   ],
