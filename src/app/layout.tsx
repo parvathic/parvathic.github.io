@@ -13,20 +13,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Parvathi Chandrasekhar | Backend Software Engineer",
+  title: "Parvathi Chandrasekhar | Senior Backend Software Engineer",
   description:
-    "Backend software engineer with 6+ years building scalable Python services, distributed backends, and AI agent platforms at Broadcom and VMware.",
+    "Senior backend software engineer with 7+ years building scalable Python services, distributed backends, and AI agent platforms at Broadcom and VMware.",
   openGraph: {
-    title: "Parvathi Chandrasekhar | Backend Software Engineer",
+    title: "Parvathi Chandrasekhar | Senior Backend Software Engineer",
     description:
-      "6+ years building scalable Python services, distributed backends, and AI agent platforms at Broadcom & VMware.",
+      "7+ years building scalable Python services, distributed backends, and AI agent platforms at Broadcom & VMware.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Parvathi Chandrasekhar | Backend Software Engineer",
+    title: "Parvathi Chandrasekhar | Senior Backend Software Engineer",
     description:
-      "6+ years building scalable Python services, distributed backends, and AI agent platforms at Broadcom & VMware.",
+      "7+ years building scalable Python services, distributed backends, and AI agent platforms at Broadcom & VMware.",
   },
 };
 
