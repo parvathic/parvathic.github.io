@@ -40,12 +40,12 @@ export default function Hero() {
         </h1>
 
         <h2 className="text-lg sm:text-xl font-mono text-accent mb-6 animate-fade-in-up opacity-0 delay-200">
-          Backend Software Engineer
+          Senior Backend Software Engineer
           <span className="animate-blink text-accent">_</span>
         </h2>
 
         <p className="text-base sm:text-lg text-muted max-w-xl leading-relaxed mb-8 animate-fade-in-up opacity-0 delay-300">
-          6+ years building scalable Python services, distributed backends,
+          7+ years building scalable Python services, distributed backends,
           and AI agent platforms at Broadcom & VMware. I own features end to
           end, from API design and data modeling through release and
           production support.
@@ -72,7 +72,7 @@ export default function Hero() {
 
         <div className="mt-10 flex flex-wrap gap-x-10 gap-y-4 animate-fade-in-up opacity-0 delay-500">
           {[
-            { value: "6+", label: "years in production" },
+            { value: "7+", label: "years in production" },
             { value: "1000s", label: "daily users served" },
             { value: "1000s", label: "VMs operated" },
           ].map((stat) => (

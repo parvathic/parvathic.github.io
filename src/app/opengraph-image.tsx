@@ -54,7 +54,7 @@ export default function Image() {
             marginBottom: 40,
           }}
         >
-          Backend Software Engineer_
+          Senior Backend Software Engineer_
         </div>
         <div
           style={{
@@ -63,7 +63,7 @@ export default function Image() {
             color: "#71717a",
           }}
         >
-          6+ years · Broadcom & VMware · Python backends · AI agents
+          7+ years · Broadcom & VMware · Python backends · AI agents
         </div>
       </div>
     ),

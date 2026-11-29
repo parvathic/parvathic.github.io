@@ -20,8 +20,8 @@ const COMMANDS: Record<string, string[]> = {
     "  help        - Show this message",
   ],
   about: [
-    "Backend Software Engineer @ Broadcom",
-    "6+ years building enterprise systems at scale.",
+    "Senior Backend Software Engineer @ Broadcom",
+    "7+ years building enterprise systems at scale.",
     "Previously Cloud SRE @ VMware.",
     "",
     "I architect Python backends used by thousands,",

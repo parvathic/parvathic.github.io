@@ -22,21 +22,11 @@ export default function About() {
 
           <div className="font-mono text-sm leading-7 text-muted space-y-4">
             <p>
-              I&apos;m a backend software engineer based in
-              San Jose, CA, with over six years of experience shipping
-              production systems at scale. At Broadcom (formerly VMware), I
-              architect enterprise Python backends used by thousands of
-              employees, build agentic AI workflows powered by LLMs and
-              Model Context Protocol (MCP), and work with the CI/CD pipelines
-              that keep it all moving.
-            </p>
-            <p>
-              Before that, I spent three years as a Cloud Site Reliability
-              Engineer at VMware, where I built and operated private cloud
-              infrastructure supporting thousands of virtual machines &mdash;
-              from Prometheus observability stacks and Ansible automation to
-              self-remediating Python workflows that kept services running
-              without human intervention.
+              Senior software engineer with 7+ years building backend systems
+              in Python and Django, from private-cloud SRE to company-wide
+              release security tooling. Currently leading development of the
+              Risk Scorecard, which gates Broadcom releases on SAST, SCA,
+              SBOM, and other security checks.
             </p>
             <p>
               I hold a Master&apos;s in Electrical Engineering from San Jose
